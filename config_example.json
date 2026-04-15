@@ -1,0 +1,17 @@
+{
+  "tables": {
+    "my_table": {
+      "image": "images/my_table.png",
+      "column_groups": [
+        ["Scale_A", "Scale_B"],
+        ["Scale_C", "Scale_D"]
+      ],
+      "sub_columns": ["G1", "G2", "G3", "G4"],
+      "row_label": "T",
+      "row_range": [90, 30],
+      "rows_in_first_segment": 6,
+      "rows_per_segment": 5,
+      "segments_per_subtable": 3
+    }
+  }
+}
